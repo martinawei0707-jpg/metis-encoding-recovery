@@ -5,7 +5,7 @@
 ## 映像
 
 ```
-ghcr.io/<你的帳號>/metis-encoding-recovery:v1.0.0
+ghcr.io/martinawei0707-jpg/metis-encoding-recovery:v1.0.0
 ```
 
 推 `v*` tag 時由 GitHub Actions（`.github/workflows/build-image.yml`）建置並推到 ghcr，job summary 會印出含 `@sha256:` 的完整名稱。
@@ -15,7 +15,7 @@ ghcr.io/<你的帳號>/metis-encoding-recovery:v1.0.0
 | 欄位 | 填什麼 |
 | :-- | :-- |
 | 目標 → 類型 | Linux 主機 |
-| 映像 | `ghcr.io/<你的帳號>/metis-encoding-recovery:v1.0.0` |
+| 映像 | `ghcr.io/martinawei0707-jpg/metis-encoding-recovery:v1.0.0` |
 | 登入使用者 | `student`（預設） |
 | shell | `/bin/bash`（預設） |
 | 難度／預估時間 | easy／10m |
@@ -72,7 +72,7 @@ ghcr.io/<你的帳號>/metis-encoding-recovery:v1.0.0
 - 沒有 `CMD`：METIS 的 Linux 主機目標會讓容器保持運作（`keep_alive`），映像自己的 CMD／ENTRYPOINT 不會執行。
 - 映像必須有 `/bin/sh`、`sleep`、登入使用者與 shell；本關以 `debian:stable-slim` 為基底，內建 `tr`、`base64`，不需 sudo、不連外網。
 - 設定 `LANG=C.UTF-8`，中文交接筆記可以正常顯示；檔名全用英文，學生不必切換中文輸入法。
-- 為了壓在 10 分鐘內：交接筆記約 15 行，第 1 題直接提供 `tr` 指令，讓學生把時間花在理解而不是打長指令上。
+- 為了壓在 10 分鐘內：第 1 題直接提供 `tr` 指令，讓學生把時間花在理解而不是打長指令上。
 
 ## 改成自己的題目
 
